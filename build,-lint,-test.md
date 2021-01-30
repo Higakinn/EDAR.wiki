@@ -8,7 +8,7 @@ $ yarn build
 ソースコード`/src`の内容がコンパイルされて`/build`に結果が保存される。
 ソースコードと結果の格納場所の設定は`tsconfig.json`にて行う。
 
-[参考](https://ja.reactjs.org/docs/static-type-checking.html#typescript)
+- [参考](https://ja.reactjs.org/docs/static-type-checking.html#typescript)
 
 ## eslintの実行について
 コンテナ内にて
@@ -20,6 +20,11 @@ $ yarn eslint . --ext .tsx --ext .ts
 
 `--ext .tsx`  , `--ext .ts`　は拡張子が"ts","tsx"のものだけをeslintにかける。
 
+
+
+- [参考1](https://qiita.com/jonakp/items/7d9f47c613c16cbf95aa)  
+- [参考2](https://qiita.com/mysticatea/items/0931a7d910fcb91733ee)
+
 ## テストの実行について
 
 コンテナ内にて
@@ -29,6 +34,4 @@ $ yarn test
 を実行
 
 
-### 参考
-- https://qiita.com/jonakp/items/7d9f47c613c16cbf95aa
-- https://qiita.com/mysticatea/items/0931a7d910fcb91733ee
+
