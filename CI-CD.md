@@ -9,6 +9,7 @@
 ## CI/CDが実行されるタイミング
 - CI(lint, test)
   - ブランチに対してpushされたタイミング
+  - (docker imageのbuild、dockerhubにdocker imageのpush)
 - CD(deploy)
   - staging環境へのデプロイ
     - releaseブランチが作成されたタイミング
