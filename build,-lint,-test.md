@@ -5,7 +5,7 @@ $ yarn build
 ```
 
 を実行することで
-ソースコード`/src`の内容がコンパイルされて`/build`に結果が保存される。
+ソースコード`/src`の内容がjavascriptにコンパイルされて`/build`に結果が保存される。
 ソースコードと結果の格納場所の設定は`tsconfig.json`にて行う。
 
 - [参考](https://ja.reactjs.org/docs/static-type-checking.html#typescript)
